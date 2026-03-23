@@ -4,7 +4,7 @@
 
 **论文**：Capturing Spatio-Temporal Dependencies in the Probabilistic Forecasting of Distribution Locational Marginal Prices
 
-## 📁 项目结构
+## 项目结构
 
 ```
 ref_code3/
@@ -29,7 +29,7 @@ ref_code3/
 └── README.md                # 本文件
 ```
 
-## 🚀 快速开始
+## 快速开始
 
 ### 1. 环境准备
 
@@ -61,12 +61,12 @@ python main.py --mode full
 ```
 
 完整流程包括：
-1. ✅ 数据加载与处理
-2. ✅ 特征工程
-3. ✅ 模型训练
-4. ✅ 验证集评估
-5. ✅ 预测2026-03-18电价
-6. ✅ 结果可视化
+1. 数据加载与处理
+2. 特征工程
+3. 模型训练
+4. 验证集评估
+5. 预测2026-03-18电价
+6. 结果可视化
 
 ### 4. 查看结果
 
@@ -225,7 +225,7 @@ Epoch [10/100] (耗时: 2.3min)
 - **区间宽度**: `interval_width.png`
 - **覆盖率诊断**: `coverage_reliability.png`
 
-## 🎯 论文复现对照
+## 论文复现对照
 
 | 论文要素 | 本实现 | 位置 |
 |---------|--------|------|
@@ -236,7 +236,7 @@ Epoch [10/100] (耗时: 2.3min)
 | 评估指标 | RMSE/MAE/Coverage/PIAW/Winkler | `src/evaluation.py` |
 | 案例网络 | IEEE30替代论文的57节点 | `data_input/ieee30_env.py` |
 
-## 🐛 常见问题
+## 常见问题
 
 ### Q1: 找不到数据文件
 
@@ -269,7 +269,7 @@ BATCH_SIZE = 8  # 从16改为8
 2. 分位数是否单调递增
 3. 模型是否收敛（查看训练曲线）
 
-## 📝 论文引用
+## 论文引用
 
 ```bibtex
 @article{dlmp_forecasting_2023,
@@ -280,7 +280,7 @@ BATCH_SIZE = 8  # 从16改为8
 }
 ```
 
-## 👨‍💻 开发说明
+## 开发说明
 
 ### 代码风格
 - 遵循PEP 8规范
@@ -293,13 +293,4 @@ BATCH_SIZE = 8  # 从16改为8
 3. **超参数调优**: 使用网格搜索或贝叶斯优化
 4. **模型集成**: 训练多个模型并集成预测
 
-## 📧 联系与支持
-
-如有问题，请查看：
-- 代码注释（详细说明）
-- `ocr_result.md`（论文解读）
-
----
-
-**祝复现顺利！🚀**
 # forecast_LMP_DLSTM
