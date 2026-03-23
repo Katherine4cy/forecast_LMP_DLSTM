@@ -111,7 +111,7 @@ python main.py --mode full
 - **点预测**: RMSE, MAE, MAPE
 - **概率预测**: Pinball Loss, Coverage, PIAW, Winkler Score
 
-## 🔧 高级用法
+## 高级用法
 
 ### 仅训练模型
 
