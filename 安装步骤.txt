@@ -1,0 +1,42 @@
+========================================
+Python 3.11.9 安装步骤
+========================================
+
+【第一步：下载】
+1. 打开浏览器，访问：
+   https://www.python.org/downloads/release/python-3119/
+
+2. 向下滚动到 "Files" 部分
+
+3. 找到并点击下载：
+   Windows installer (64-bit)
+   文件名：python-3.11.9-amd64.exe
+   大小：约 25 MB
+
+【第二步：安装】
+1. 双击运行下载的 python-3.11.9-amd64.exe
+
+2. ⚠️ 重要！在安装界面：
+   ☑️ 勾选 "Add python.exe to PATH"
+   ☑️ 勾选 "Install launcher for all users"
+
+3. 点击 "Install Now"（推荐安装）
+
+4. 等待安装完成（约2-3分钟）
+
+5. 看到 "Setup was successful" 后，点击 "Close"
+
+【第三步：验证安装】
+1. 打开新的命令行窗口（重要：必须是新窗口）
+   按 Win+R，输入 cmd，回车
+
+2. 输入命令：
+   python3.11 --version
+
+3. 应显示：
+   Python 3.11.9
+
+【完成后】
+告诉我"Python 3.11安装完成"，我会继续指导下一步。
+
+========================================

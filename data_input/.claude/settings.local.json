@@ -1,0 +1,42 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cmd.exe /c activate.bat)",
+      "Bash(source ../.venv/Scripts/activate)",
+      "Bash(pip list:*)",
+      "Bash(python -c \"import sys; print\\(''Python:'', sys.executable\\)\")",
+      "Bash(pip --version)",
+      "Bash(ls -lh src/*.py data_input/*.py data_input/*.csv)",
+      "Bash(wc -l src/*.py data_input/*.py)",
+      "Bash(python3.11 --version)",
+      "Bash(where python3.11)",
+      "Bash(py -3.11 --version)",
+      "Bash(py --list)",
+      "Bash(cmd.exe /c rebuild_env.bat)",
+      "Bash(.venv/Scripts/python.exe -c \"import torch; print\\(''PyTorch版本:'', torch.__version__\\); print\\(''PyTorch导入成功！''\\)\")",
+      "Bash(py -3.11 -m venv .venv)",
+      "Bash(.venv/Scripts/python.exe --version)",
+      "Bash(.venv/Scripts/python.exe -m pip install --upgrade pip)",
+      "Bash(.venv/Scripts/python.exe -m pip install -r requirements.txt)",
+      "Bash(.venv/Scripts/python.exe -c \"import torch; print\\(''✓ PyTorch版本:'', torch.__version__\\); print\\(''✓ CUDA可用:'', torch.cuda.is_available\\(\\)\\); print\\(''✓ 设备:'', ''CUDA'' if torch.cuda.is_available\\(\\) else ''CPU''\\); print\\(''✓ PyTorch导入成功！''\\)\")",
+      "Bash(.venv/Scripts/python.exe -c \"import numpy as np; import pandas as pd; import sklearn; print\\(''✓ NumPy版本:'', np.__version__\\); print\\(''✓ Pandas版本:'', pd.__version__\\); print\\(''✓ Scikit-learn版本:'', sklearn.__version__\\); print\\(''✓ 所有依赖包正常！''\\)\")",
+      "Bash(.venv/Scripts/python.exe -m pip uninstall torch torchvision torchaudio -y)",
+      "Bash(.venv/Scripts/python.exe -m pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu)",
+      "Bash(.venv/Scripts/python.exe -c \"import torch; print\\(''PyTorch version:'', torch.__version__\\); print\\(''CUDA available:'', torch.cuda.is_available\\(\\)\\); print\\(''Device:'', ''CUDA'' if torch.cuda.is_available\\(\\) else ''CPU''\\)\")",
+      "Bash(.venv/Scripts/python.exe -m pip install torch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cpu)",
+      "Bash(.venv/Scripts/python.exe -c \"import torch; print\\(''PyTorch version:'', torch.__version__\\); print\\(''Import successful!''\\)\")",
+      "Bash(.venv/Scripts/python.exe -c \"import torch; import numpy as np; import pandas as pd; import sklearn; import matplotlib; print\\(''=== Environment Check ===''\\); print\\(''Python:'', __import__\\(''sys''\\).version.split\\(\\)[0]\\); print\\(''PyTorch:'', torch.__version__\\); print\\(''NumPy:'', np.__version__\\); print\\(''Pandas:'', pd.__version__\\); print\\(''Scikit-learn:'', sklearn.__version__\\); print\\(''Matplotlib:'', matplotlib.__version__\\); print\\(''=== All packages OK! ===''\\)\")",
+      "Bash(../.venv/Scripts/python.exe main.py --mode full)",
+      "Bash(../.venv/Scripts/python.exe main.py --mode full --skip-training)",
+      "Bash(../.venv/Scripts/python.exe generate_input_data.py)",
+      "Bash(pandoc:*)",
+      "Bash(python -c \"import markdown; print\\(''markdown installed''\\)\")",
+      "Bash(python -c \"import weasyprint; print\\(''weasyprint installed''\\)\")",
+      "Bash(python -c \"import pdfkit; print\\(''pdfkit installed''\\)\")",
+      "Bash(.venv/Scripts/python.exe -m pip install markdown weasyprint --quiet)",
+      "Bash(python convert_md_to_pdf.py)",
+      "Bash(.venv/Scripts/python.exe -m pip install markdown fpdf2 --quiet)",
+      "Bash(python convert_md_to_html_pdf.py)"
+    ]
+  }
+}

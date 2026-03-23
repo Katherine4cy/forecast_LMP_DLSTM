@@ -1,0 +1,69 @@
+========================================
+  环境配置 - 简易操作指南
+========================================
+
+【M电脑上 - 你现在】
+
+请打开PowerShell或CMD（不要用Git Bash），然后：
+
+1. 进入项目目录：
+   cd C:\Users\ying1.cao\Desktop\Mine\LMP_fore\ref_code3
+
+2. 双击运行（推荐）：
+   setup_env.bat
+
+   或者手动运行这些命令：
+   rmdir /s /q .venv
+   python -m venv .venv
+   .venv\Scripts\activate
+   python -m pip install --upgrade pip
+   python -m pip install torch numpy pandas matplotlib scikit-learn tqdm
+
+3. 验证安装：
+   .venv\Scripts\python --version
+   .venv\Scripts\python -m pip list
+
+完成！
+
+========================================
+
+【回O电脑时】
+
+1. 压缩这些文件（不要包含.venv文件夹）：
+   - data_input/
+   - src/
+   - setup_env.bat
+   - FOR_GPT_ON_O_COMPUTER.md
+   - requirements.txt
+   - README.md
+
+2. 拷贝到U盘或上传网盘
+
+3. 在O电脑上：
+   - 解压文件
+   - 双击运行 setup_env.bat
+   - 告诉GPT查看 FOR_GPT_ON_O_COMPUTER.md
+
+========================================
+
+【快速运行项目】
+
+# 激活环境（每次使用前）
+.venv\Scripts\activate
+
+# 生成数据
+python data_input\input_data.py
+
+# 训练模型
+cd src
+python main.py --mode full
+
+# 查看结果
+explorer ..\results\figures
+
+========================================
+
+如有问题，双击运行：setup_env.bat
+会重新配置环境，99%问题都能解决！
+
+========================================

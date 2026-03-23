@@ -1,0 +1,56 @@
+# ========================================
+# Git忽略文件 - 跨平台开发
+# ========================================
+
+# 虚拟环境（不同电脑不同环境）
+.venv/
+venv/
+env/
+ENV/
+
+# Python缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 数据文件（通常很大，不上传）
+*.csv
+*.h5
+*.pkl
+*.pickle
+
+# 模型文件（很大）
+results/models/*.pth
+results/models/*.pt
+
+# 日志文件
+*.log
+results/logs/*.log
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE配置
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 临时文件
+*.tmp
+*.bak
+*.swp
+
+# ========================================
+# 保留的文件（要上传的）
+# ========================================
+!results/.gitkeep
+!data_input/historical_data.csv.example
