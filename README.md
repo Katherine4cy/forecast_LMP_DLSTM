@@ -75,7 +75,7 @@ python main.py --mode full
 - **预测结果**: `results/predictions_2026-03-18.csv`
 - **可视化图形**: `results/figures/`
 
-## 📊 核心功能
+## 核心功能
 
 ### 模型配置（基于论文最优参数）
 
@@ -163,7 +163,7 @@ python src/model.py
 python src/train.py
 ```
 
-## 📈 预期输出
+## 预期输出
 
 ### 1. 训练过程
 
